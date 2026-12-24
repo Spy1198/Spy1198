@@ -20,4 +20,9 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 - **[study-tutor](https://github.com/Spy1198/study-tutor)**: answers questions from my lecture PDFs and cites the page. It had the right page in its top 5 for 24 of 25 test questions
 - **[code-search-index-engine](https://github.com/Spy1198/code-search-index-engine)**: a small code search tool with its own inverted index and BM25 ranking, benchmarked against ripgrep
 
+**Games you can play in the browser**
+
+- **[Logic Four](https://spy1198.github.io/logic-four/)** ([code](https://github.com/Spy1198/logic-four)): four in a row where a logic gate decides whose disc falls. Play a friend online, or a computer player that uses minimax with alpha-beta pruning
+- **[Type Along](https://spy1198.github.io/type-along/)** ([code](https://github.com/Spy1198/type-along)): type the lyrics of almost any song at the speed of the singer
+
 **Learning now:** machine learning, and data structures and algorithms in Python
