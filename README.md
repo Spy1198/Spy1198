@@ -4,7 +4,8 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 
 **Open source**
 
-- **[darnit](https://github.com/darnitdevorg/darnit)** (OpenSSF): 4 merged PRs
+- **[darnit](https://github.com/darnitdevorg/darnit)** (OpenSSF): 5 merged PRs
+  - [#1358](https://github.com/darnitdevorg/darnit/pull/1358): make a mistyped query an error, because it could count as a passed security check
   - [#1330](https://github.com/darnitdevorg/darnit/pull/1330): fix security checks that could pass wrongly because they read only the first 2,000 characters of a command's output
   - [#1203](https://github.com/darnitdevorg/darnit/pull/1203): show a clear error instead of a traceback when a control fails to load
   - [#1254](https://github.com/darnitdevorg/darnit/pull/1254): document how a shell pipeline can hide a failed check
