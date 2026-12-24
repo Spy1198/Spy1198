@@ -13,8 +13,9 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 
 **Projects**
 
-- **[inherited-risk-prototype](https://github.com/Spy1198/inherited-risk-prototype)**: do well-run projects depend on weaker ones? Joins OpenSSF Scorecard, deps.dev and OSV data
+- **[inherited-risk-prototype](https://github.com/Spy1198/inherited-risk-prototype)**: do well-run apps depend on weaker ones? I measured 30 apps and their 1,432 direct dependencies with OpenSSF Scorecard, deps.dev and OSV
 - **[oss-crs-atheris-poc](https://github.com/Spy1198/oss-crs-atheris-poc)**: a Python fuzzing harness that found a bug in isodate ([fix proposed](https://github.com/gweis/isodate/pull/131))
 - **[darnit-toy-plugin](https://github.com/Spy1198/darnit-toy-plugin)**: a small compliance plugin, with notes on what was hard for a newcomer
+- **[code-search-index-engine](https://github.com/Spy1198/code-search-index-engine)**: a small code search tool with its own inverted index and BM25 ranking, benchmarked against ripgrep
 
 **Learning now:** machine learning, and data structures and algorithms in Python
