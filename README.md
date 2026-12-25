@@ -22,6 +22,7 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 
 **Games you can play in the browser**
 
+- **[Bit Drop](https://spy1198.github.io/bit-drop/)** ([code](https://github.com/Spy1198/bit-drop)): numbers fall, and you flip bits to match them in binary before they land. Works offline
 - **[Logic Four](https://spy1198.github.io/logic-four/)** ([code](https://github.com/Spy1198/logic-four)): four in a row where a logic gate decides whose disc falls. Play a friend online, or a computer player that uses minimax with alpha-beta pruning
 - **[Type Along](https://spy1198.github.io/type-along/)** ([code](https://github.com/Spy1198/type-along)): type the lyrics of almost any song at the speed of the singer
 
