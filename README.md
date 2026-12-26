@@ -2,6 +2,10 @@
 
 First-year B.Tech AI student at Bennett University, India. I like building data and ML tools in Python, and I contribute to open source.
 
+[![A comet swings round a black hole into a star, then 200 comets learn to do the same](https://raw.githubusercontent.com/Spy1198/slingstar/main/docs/slingstar.gif)](https://spy1198.github.io/slingstar/)
+
+**[Slingstar](https://spy1198.github.io/slingstar/)** ([code](https://github.com/Spy1198/slingstar)): pull back, let go, hit the star. Or watch 200 comets learn to do it with an evolutionary algorithm, written in plain JavaScript.
+
 **Open source**
 
 - **[darnit](https://github.com/darnitdevorg/darnit)** (OpenSSF): 5 merged PRs
