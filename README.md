@@ -18,6 +18,7 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 
 **Projects**
 
+- **[ai-silent-mistakes](https://github.com/Spy1198/ai-silent-mistakes)**: does an AI agent tell you when your data is broken? In a small test it warned the user in 1 of 10 cases, and in 10 of 10 when its tool pointed the problem out
 - **[inherited-risk-prototype](https://github.com/Spy1198/inherited-risk-prototype)**: do well-run apps depend on weaker ones? I measured 30 apps and their 1,432 direct dependencies with OpenSSF Scorecard, deps.dev and OSV
 - **[oss-crs-atheris-poc](https://github.com/Spy1198/oss-crs-atheris-poc)**: a Python fuzzing harness that found a bug in isodate ([fix proposed](https://github.com/gweis/isodate/pull/131))
 - **[darnit-toy-plugin](https://github.com/Spy1198/darnit-toy-plugin)**: a small compliance plugin, with notes on what was hard for a newcomer
