@@ -4,7 +4,7 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 
 [![A comet swings round a black hole into a star, then 200 comets learn to do the same](https://raw.githubusercontent.com/Spy1198/slingstar/main/docs/slingstar.gif)](https://spy1198.github.io/slingstar/)
 
-**[Slingstar](https://spy1198.github.io/slingstar/)** ([code](https://github.com/Spy1198/slingstar)): pull back, let go, hit the star. Or watch 200 comets learn to do it with an evolutionary algorithm, written in plain JavaScript.
+**[Slingstar](https://spy1198.github.io/slingstar/)** ([code](https://github.com/Spy1198/slingstar)): pull back, let go, hit the star, with 50+ levels across many different worlds. Or watch 200 comets learn to do it with an evolutionary algorithm, written in plain JavaScript.
 
 **Open source**
 
@@ -14,7 +14,11 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
   - [#1203](https://github.com/darnitdevorg/darnit/pull/1203): show a clear error instead of a traceback when a control fails to load
   - [#1254](https://github.com/darnitdevorg/darnit/pull/1254): document how a shell pipeline can hide a failed check
   - [#1130](https://github.com/darnitdevorg/darnit/pull/1130): README fixes
-- **[OSS-CRS](https://github.com/ossf/oss-crs)** (OpenSSF): [measured why a fuzzer ignored its starting inputs](https://github.com/ossf/oss-crs/pull/692#issuecomment-7987443075), and tested a one-line fix that raised coverage about 2.8x on libxml2
+- **[FLAML](https://github.com/microsoft/FLAML)** (Microsoft): 3 merged PRs
+  - [#1775](https://github.com/microsoft/FLAML/pull/1775): fix token classification, which failed in training when the labels had a custom index
+  - [#1774](https://github.com/microsoft/FLAML/pull/1774): make the Pearson and Spearman metrics work with pandas labels
+  - [#1776](https://github.com/microsoft/FLAML/pull/1776): return an array when predicting a single row in text regression
+- **[OSS-CRS](https://github.com/ossf/oss-crs)** (OpenSSF): [measured why a fuzzer ignored its starting inputs](https://github.com/ossf/oss-crs/pull/692#issuecomment-7987443075), and tested a one-line fix that raised coverage about 2.8x on libxml2. Also [tested a fix for results lost on exit](https://github.com/ossf/oss-crs/pull/732) and showed a case it missed, which led to a new command in that PR
 
 **Projects**
 
