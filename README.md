@@ -14,10 +14,13 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
   - [#1203](https://github.com/darnitdevorg/darnit/pull/1203): show a clear error instead of a traceback when a control fails to load
   - [#1254](https://github.com/darnitdevorg/darnit/pull/1254): document how a shell pipeline can hide a failed check
   - [#1130](https://github.com/darnitdevorg/darnit/pull/1130): README fixes
-- **[FLAML](https://github.com/microsoft/FLAML)** (Microsoft): 3 merged PRs
+- **[FLAML](https://github.com/microsoft/FLAML)** (Microsoft): 7 merged PRs, including
+  - [#1782](https://github.com/microsoft/FLAML/pull/1782): fix `predict` for token classification models logged to MLflow
+  - [#1784](https://github.com/microsoft/FLAML/pull/1784) and [#1792](https://github.com/microsoft/FLAML/pull/1792): stop hiding the GPUs from later code after a transformer is trained, or fails to train
+  - [#1783](https://github.com/microsoft/FLAML/pull/1783): add the missing "summarize: " prefix in summarization tasks
   - [#1775](https://github.com/microsoft/FLAML/pull/1775): fix token classification, which failed in training when the labels had a custom index
-  - [#1774](https://github.com/microsoft/FLAML/pull/1774): make the Pearson and Spearman metrics work with pandas labels
-  - [#1776](https://github.com/microsoft/FLAML/pull/1776): return an array when predicting a single row in text regression
+- **[causalml](https://github.com/uber/causalml)** (Uber): [#1362](https://github.com/uber/causalml/pull/1362), skip rows with a missing score when matching nearest neighbors
+- **[RISC-V ISA Explorer](https://github.com/riscv/riscv-isa-explorer)**: [#904](https://github.com/riscv/riscv-isa-explorer/pull/904), explain the mistake when a profile name is pasted as `-march`
 - **[OSS-CRS](https://github.com/ossf/oss-crs)** (OpenSSF): [measured why a fuzzer ignored its starting inputs](https://github.com/ossf/oss-crs/pull/692#issuecomment-7987443075), and tested a one-line fix that raised coverage about 2.8x on libxml2. Also [tested a fix for results lost on exit](https://github.com/ossf/oss-crs/pull/732) and showed a case it missed, which led to a new command in that PR
 
 **Projects**
