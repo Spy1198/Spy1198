@@ -8,7 +8,9 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
 
 **Open source**
 
-- **[darnit](https://github.com/darnitdevorg/darnit)** (OpenSSF): 5 merged PRs
+- **[darnit](https://github.com/darnitdevorg/darnit)** (OpenSSF): 7 merged PRs
+  - [#1525](https://github.com/darnitdevorg/darnit/pull/1525): recognize `npm-shrinkwrap.json` and `pylock.toml`, so projects that use them no longer fail the lock file check
+  - [#1497](https://github.com/darnitdevorg/darnit/pull/1497): find license files named `LICENSE-MIT`, `LICENSE-APACHE` or `MIT-LICENSE`, the names many Rust projects use
   - [#1358](https://github.com/darnitdevorg/darnit/pull/1358): make a mistyped query an error, because it could count as a passed security check
   - [#1330](https://github.com/darnitdevorg/darnit/pull/1330): fix security checks that could pass wrongly because they read only the first 2,000 characters of a command's output
   - [#1203](https://github.com/darnitdevorg/darnit/pull/1203): show a clear error instead of a traceback when a control fails to load
