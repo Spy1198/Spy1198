@@ -24,6 +24,7 @@ First-year B.Tech AI student at Bennett University, India. I like building data 
   - [#1775](https://github.com/microsoft/FLAML/pull/1775): fix token classification, which failed in training when the labels had a custom index
 - **[recommenders](https://github.com/recommenders-team/recommenders)**: [#2529](https://github.com/recommenders-team/recommenders/pull/2529), keep a column named `key` when pairing users and items
 - **[causalml](https://github.com/uber/causalml)** (Uber): [#1362](https://github.com/uber/causalml/pull/1362), skip rows with a missing score when matching nearest neighbors
+- **[Panel](https://github.com/holoviz/panel)** (HoloViz): [#9578](https://github.com/holoviz/panel/pull/9578), use the number of rows and columns you pass when copying a `GridSpec`
 - **[RISC-V ISA Explorer](https://github.com/riscv/riscv-isa-explorer)**: [#904](https://github.com/riscv/riscv-isa-explorer/pull/904), explain the mistake when a profile name is pasted as `-march`
 - **[OSS-CRS](https://github.com/ossf/oss-crs)** (OpenSSF): [measured why a fuzzer ignored its starting inputs](https://github.com/ossf/oss-crs/pull/692#issuecomment-7987443075), and tested a one-line fix that raised coverage about 2.8x on libxml2. Also [tested a fix for results lost on exit](https://github.com/ossf/oss-crs/pull/732) and showed a case it missed, which led to a new command in that PR
 
